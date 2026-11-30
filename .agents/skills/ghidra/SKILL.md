@@ -62,7 +62,7 @@ A project holds both programs for a build: `HeroesOfTheStorm_x64.exe` (the file,
 
 ```powershell
 $g = [Environment]::GetEnvironmentVariable('GHIDRA_INSTALL_DIR','User')
-$skills = 'C:\heroesreplay\HeroesClientSDK\.agents\skills\ghidra\scripts'   # or your worktree
+$skills = 'C:\Projects\HeroesReplay\HeroesClientSDK\.agents\skills\ghidra\scripts'   # or your worktree
 $env:GHIDRA_HEADLESS_MAXMEM = '4G'     # 6G-8G for a full analysis of a client image
 [Diagnostics.Process]::GetCurrentProcess().PriorityClass = 'BelowNormal'
 
