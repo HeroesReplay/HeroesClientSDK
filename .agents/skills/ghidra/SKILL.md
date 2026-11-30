@@ -1,7 +1,7 @@
 ---
 name: ghidra
 description: >
-  Ghidra 12.1.4 headless on ASA-SERVER for reverse engineering Heroes of the Storm client builds:
+  Ghidra 12.1.4 headless on TOWER-DEV for reverse engineering Heroes of the Storm client builds:
   where it is installed, per-build projects under C:\heroesreplay\re\ghidra, analysis options for
   a large x64 binary, reusing a project with -process -noanalysis, and the GhidraScripts in
   scripts/ (FindBytePattern, XrefsToAddress, FindRipRelativeLoads, MakeSignature, ExportFunction,
@@ -12,7 +12,7 @@ description: >
 
 # Ghidra (headless)
 
-## Install on ASA-SERVER
+## Install on TOWER-DEV
 
 | What | Value |
 | --- | --- |
