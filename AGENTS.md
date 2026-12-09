@@ -51,7 +51,7 @@ SHA-256. The usage, the install, the build and the release steps are in [README.
 5. **Launch a client only for live verification or RE, under the lock.** Launching clients and
    reading them with the SDK is the owner's acceptance bar for a new read, so an SDK task may start
    a Heroes client, but only when all of these hold:
-   - it is on ASA-SERVER (the dev box), never the stream PC (DESKTOP-8SJEK72);
+   - it is on TOWER-DEV (the dev box), never the stream PC (DESKTOP-8SJEK72);
    - it holds `C:\heroesreplay\asa-live.lock`, taken only while `C:\heroesreplay\asa-release-pending`
      does not exist (a release or e2e agent has priority), and it releases the lock after
      `heroesreplay services stop` shows no Heroes or heroesreplay process left;
@@ -94,7 +94,7 @@ neither first-party (the table below) nor pinned in `.agents/skills/vendored.jso
 | Skill | Use when |
 | --- | --- |
 | `.agents/skills/heroes-client-re` | Adding a memory read: the rules, memory images, the frame tree and class names, patterns that survive builds, tests, the multi-client rule, and where each HeroesReplay#292 state stands |
-| `.agents/skills/ghidra` | Ghidra 12.1 headless on ASA-SERVER: projects per build, analysis presets, the GhidraScripts, timings and pitfalls |
+| `.agents/skills/ghidra` | Ghidra 12.1 headless on TOWER-DEV: projects per build, analysis presets, the GhidraScripts, timings and pitfalls |
 | `.agents/skills/heroes-client-launch` | How clients are installed, versioned, started and downloaded: `Versions\Base*`, HeroesSwitcher, Battle.net and its Agent, the current and previous patch, missing builds, `Variables.txt`, and the dialogs |
 | `.agents/skills/dotnet-10-csharpier` | This repo's .NET 10 setup: the slnx, CSharpier, analyzers, xUnit, MinVer, the package and CI |
 

@@ -24,7 +24,7 @@ ASA-SERVER's install showed on 2026-10-08. The SDK itself only reads clients tha
 
 - **Launch only for live verification or RE, under the lock** (AGENTS.md rule 5). Launching clients
   and reading them with the SDK is the acceptance bar for a new read. An SDK or RE task may start a
-  client only on ASA-SERVER, only while it holds `C:\heroesreplay\asa-live.lock` (taken only while
+  client only on TOWER-DEV, only while it holds `C:\heroesreplay\asa-live.lock` (taken only while
   `C:\heroesreplay\asa-release-pending` does not exist), and only the way HeroesReplay starts one:
   Battle.net `--exec="launch Hero"` (SSO) for the current patch, HeroesSwitcher with a `.StormReplay`
   for a previous patch (or without SSO to show the login form). Read it read-only, close what you
